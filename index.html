@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick & Morty - Personagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="rm-header">
+            <h1>Rick & Morty</h1>
+            <p class="subtitle">Personagens — API pública</p>
+        </header>
+
+        <div class="controls">
+            <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Pesquisar personagem (ex: Rick, Morty)"
+                autocomplete="off"
+            >
+            <select id="filterSelect" class="filter-select">
+                <option value="">Todos</option>
+                <option value="aliado">Vivos</option>
+                <option value="vilao">Mortos</option>
+                <option value="neutro">Desconhecido</option>
+            </select>
+            <button id="resetBtn" class="reset-btn">Limpar</button>
+        </div>
+
+        <div id="loading" class="loading">
+            Carregando personagens da API Rick & Morty...
+        </div>
+
+        <div id="cardsContainer" class="cards-container">
+            <!-- Cards serão inseridos aqui via JavaScript -->
+        </div>
+
+        <div id="noResults" class="no-results">
+            Nenhum personagem encontrado.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

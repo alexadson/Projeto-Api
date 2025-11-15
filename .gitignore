@@ -1,0 +1,24 @@
+# Node / general
+node_modules/
+.DS_Store
+.vscode/
+
+# OS
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Python server
+__pycache__/
+
+# Build
+dist/
+
+# IDE
+.idea/
+
+# Ignore local images folder if you add later
+images/
